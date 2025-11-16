@@ -1,0 +1,7 @@
+matplotlib
+seaborn
+spacy
+transformers
+datasets
+scikit-learn
+notebook
